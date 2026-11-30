@@ -1,0 +1,292 @@
+{
+  "config": {
+    "mode": "synthetic",
+    "scenario": "correlated",
+    "size": 24,
+    "trials": 4,
+    "outlier_fraction": 0.2,
+    "outlier_scale": 2.0,
+    "sigma": 0.1,
+    "sigma_bad": 2.5,
+    "pi": 0.8,
+    "ridge": 0.0001,
+    "smooth": 1.0,
+    "kappa": 1.5,
+    "cutoff": 0.35,
+    "iters": 22,
+    "seed": 20261122,
+    "questions": 4,
+    "input": "qwen_collective_syndrome_results.json",
+    "output": "/mnt/data/qwen_spectral_collective_correlated.json"
+  },
+  "trials": [
+    {
+      "LS": {
+        "metrics": {
+          "rmse": 1.990937694006611
+        },
+        "cg_iter": 15,
+        "F": null,
+        "outer": null
+      },
+      "Huber": {
+        "metrics": {
+          "rmse": 1.991071848066496
+        },
+        "cg_iter": 191,
+        "F": null,
+        "outer": null
+      },
+      "independent_DFT": {
+        "metrics": {
+          "rmse": 1.9910124067972506,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 75,
+        "F": -100.780817141237,
+        "outer": 5
+      },
+      "collective_DFT": {
+        "metrics": {
+          "rmse": 1.9910103686691127,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 75,
+        "F": -100.77933460816372,
+        "outer": 5
+      },
+      "spectral_DFT": {
+        "metrics": {
+          "rmse": 1.9910103686688183,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 75,
+        "F": -100.77933460816371,
+        "outer": 5
+      },
+      "spectral_kernel_DFT": {
+        "metrics": {
+          "rmse": 1.9910104682830003,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 75,
+        "F": -100.77930308275951,
+        "outer": 5
+      },
+      "spectral_vs_direct_max_abs": 1.9138957085829134e-10,
+      "spectral_vs_direct_energy_gap": 1.4210854715202004e-14,
+      "bad_constraints": 20,
+      "m_constraints": 56,
+      "elapsed_sec": 0.082
+    },
+    {
+      "LS": {
+        "metrics": {
+          "rmse": 2.0054401962540642
+        },
+        "cg_iter": 15,
+        "F": null,
+        "outer": null
+      },
+      "Huber": {
+        "metrics": {
+          "rmse": 2.007189721165198
+        },
+        "cg_iter": 321,
+        "F": null,
+        "outer": null
+      },
+      "independent_DFT": {
+        "metrics": {
+          "rmse": 2.0064479349807622,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 240,
+        "F": -90.41976429808611,
+        "outer": 15
+      },
+      "collective_DFT": {
+        "metrics": {
+          "rmse": 2.00629540190844,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 160,
+        "F": -90.37928297251747,
+        "outer": 10
+      },
+      "spectral_DFT": {
+        "metrics": {
+          "rmse": 2.0062954019232593,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 150,
+        "F": -90.37928297251757,
+        "outer": 10
+      },
+      "spectral_kernel_DFT": {
+        "metrics": {
+          "rmse": 2.006301703196904,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 150,
+        "F": -90.37942358628615,
+        "outer": 10
+      },
+      "spectral_vs_direct_max_abs": 4.6398040964845677e-10,
+      "spectral_vs_direct_energy_gap": 9.947598300641403e-14,
+      "bad_constraints": 20,
+      "m_constraints": 56,
+      "elapsed_sec": 0.049
+    },
+    {
+      "LS": {
+        "metrics": {
+          "rmse": 1.9869004156793713
+        },
+        "cg_iter": 14,
+        "F": null,
+        "outer": null
+      },
+      "Huber": {
+        "metrics": {
+          "rmse": 1.986574398052451
+        },
+        "cg_iter": 124,
+        "F": null,
+        "outer": null
+      },
+      "independent_DFT": {
+        "metrics": {
+          "rmse": 1.9868500873750445,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 60,
+        "F": -102.21446969782295,
+        "outer": 4
+      },
+      "collective_DFT": {
+        "metrics": {
+          "rmse": 1.986853327995401,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 60,
+        "F": -102.2137433505867,
+        "outer": 4
+      },
+      "spectral_DFT": {
+        "metrics": {
+          "rmse": 1.9868533279970295,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 56,
+        "F": -102.2137433505867,
+        "outer": 4
+      },
+      "spectral_kernel_DFT": {
+        "metrics": {
+          "rmse": 1.9868534242782618,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 56,
+        "F": -102.21376524878647,
+        "outer": 4
+      },
+      "spectral_vs_direct_max_abs": 1.3229684014959275e-10,
+      "spectral_vs_direct_energy_gap": 0.0,
+      "bad_constraints": 20,
+      "m_constraints": 56,
+      "elapsed_sec": 0.015
+    },
+    {
+      "LS": {
+        "metrics": {
+          "rmse": 2.000047421327348
+        },
+        "cg_iter": 15,
+        "F": null,
+        "outer": null
+      },
+      "Huber": {
+        "metrics": {
+          "rmse": 1.999042201979452
+        },
+        "cg_iter": 253,
+        "F": null,
+        "outer": null
+      },
+      "independent_DFT": {
+        "metrics": {
+          "rmse": 1.99840035420871,
+          "precision": 0.0,
+          "recall": 0.0,
+          "flags": 1
+        },
+        "cg_iter": 176,
+        "F": -92.33655958040671,
+        "outer": 10
+      },
+      "collective_DFT": {
+        "metrics": {
+          "rmse": 1.9997772901944573,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 352,
+        "F": -91.82366909718664,
+        "outer": 22
+      },
+      "spectral_DFT": {
+        "metrics": {
+          "rmse": 1.999777290178749,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 330,
+        "F": -91.82366909718682,
+        "outer": 22
+      },
+      "spectral_kernel_DFT": {
+        "metrics": {
+          "rmse": 1.9997947005274321,
+          "precision": null,
+          "recall": 0.0,
+          "flags": 0
+        },
+        "cg_iter": 315,
+        "F": -91.82026174160754,
+        "outer": 21
+      },
+      "spectral_vs_direct_max_abs": 5.823022064532779e-10,
+      "spectral_vs_direct_energy_gap": 1.8474111129762605e-13,
+      "bad_constraints": 20,
+      "m_constraints": 56,
+      "elapsed_sec": 0.088
+    }
+  ]
+}

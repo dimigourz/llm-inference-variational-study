@@ -1,0 +1,4 @@
+model,method,correct,total,reported_seconds,changed_tokens,evidence
+Qwen2.5-0.5B,base,97,100,3.7,0,historical user-reported log
+Qwen2.5-0.5B,pairwise,97,100,10.6,0,historical user-reported log
+Qwen2.5-0.5B,kpairwise,97,100,10.9,0,historical user-reported log

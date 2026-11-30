@@ -1,0 +1,69 @@
+================================================================================
+QUESTION 1: Brenda invests $300 at simple interest equal to three-quarters of the original amount per year. How much money does she have in total after 3 years?
+================================================================================
+
+E4 GENERATED TEXT:
+
+Brennand invest $3030003300003003333000000300000000303300000000000000300003100130303101000013300001111030000100010001003131300000000001000130000000100130111033333333331010000000300300003111030001000100010101010311103001000330003300100000003003001331030001003301133103
+
+Generated tokens: 256
+Extracted answer: None
+
+================================================================================
+QUESTION 2: All members of Club R are artists. No artists are licensed pilots. Can any member of Club R be a licensed pilot? Explain briefly.
+================================================================================
+
+E4 GENERATED TEXT:
+
+All members in the club are either artists or licensed pilot, and all members are either licensed or not, and all members are either pilots and not artists or licensed and not artists, and all members are either licensed and not artists and not licensed and not pilots and not licensed or not licensed or not licensed and not licensed and not licensed or not not not not not not not not not not not not not not not not not not not not not not licensed and not not and not not and not and not not not not not not and not and not and not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not and not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not and not not and not not not not not not not not not not not not not not not not not not not not not not not not not not not not and not not and not and not and not not not not not not not not not not not not not not not not not not not not not not not
+
+Generated tokens: 256
+Extracted answer: None
+
+================================================================================
+QUESTION 3: Use only this notice: 'The archive is open Tuesday to Friday from 10:00 to 16:00, and Saturday from 11:00 to 14:00. It is closed Sunday and Monday.' A visitor arrives Monday at 12:00. Can the visitor enter?
+================================================================================
+
+E4 GENERATED TEXT:
+
+The archive's operating schedule allows for the arrival of the first person on the given Monday, as the visitor arrived after the first day of the archive's opening, and before the first day of the weekend, so the first day of the archive is not a Sunday, and the first person on the given Monday is not the first person of the archive, and the archive's opening is not on the first of the month, and the first person on the given Monday is the first of the archive's first opening, and the first person is not the first of the first of the first of the first, the first of the second of the third of the first of the first of the second, the first of the first of the third, the first of the first of the third of the third of the third of the third of the third of the first of the third of the first of the first of the first of the first of the first of the first of the second of the first of the first of the third of the first of the first of the first of the third of the first of the first of the third of the first of the third of the third of the third of the first of the second of the third of the first of the third of the first, the
+
+Generated tokens: 256
+Extracted answer: None
+
+================================================================================
+QUESTION 4: A product must be tested before it can be packaged, packaged before it can be labelled, and labelled before it can be shipped. Testing is complete; nothing else has been done. Which operation should happen next?
+================================================================================
+
+E4 GENERATED TEXT:
+
+The next logical sequence of operations after the initial product has completed the necessary test and is now in its final stage before being labelled or labelled and then being packed and finally being packaged and then being packaged and finally being packaged and then finally being packaged and then being packaged and then being labelled and then finally being packaged and then finally being packaged and being packaged before being packaged and being packed and being packaged and being packaged before being packaged and being packaged and being packed and being packed and being packed and being packed and being packed and being packed and being packaged and finally before finally before being packaged before being packed and being packaged and being packaged before being packaged and finally before finally before finally before being packaged and being packaged and finally before finally before before finally before before being before being being being being being being being being before being being before being before being being being being before being being being before being being being being being before being being being being before being being being being being being being before being being before being being being being being being before being being being being being being being being being before being being being being before being being before being being being being being being being before being being being being being being being being being being being being being being being being before being before being being being being being being being being being
+
+Generated tokens: 256
+Extracted answer: None
+
+================================================================================
+QUESTION 5: In Python, what value is printed by this code?
+items = [1, 2]
+other = items
+other.append(3)
+print(len(items))
+================================================================================
+
+E4 GENERATED TEXT:
+
+The value that is printed by the above Python script will not be the same as the value that is printed when the same Python script was executed with the same inputs on the same machine on the same day at the exact moment that the same Python script is executed with the exact same inputs on the exact same machine and the same exact moment that the exact same exact same exact same exact same exact same exact identical exact same exact same identical exact same exact identical exact same identical identical same identical identical identical same same same identical identical same identical identical identical same identical identical identical identical identical same same identical identical same identical identical identical same identical identical identical identical identical identical identical identical identical identical same identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical same identical identical identical identical same identical identical identical identical identical identical same identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical same identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical same identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical identical
+
+Generated tokens: 256
+Extracted answer: None
+
+================================================================================
+QUESTION 6: An ideal gas is in a rigid sealed container with a constant amount of gas. Its absolute temperature in kelvin doubles. What happens to its pressure?
+================================================================================
+
+E4 GENERATED TEXT:
+
+The ideal gases follow the ideal gas equation, which relates the temperature and the absolute temperature to the absolute temperature and the absolute temperature to its absolute temperature and its absolute absolute temperature and the absolute absolute absolute absolute and its relative absolute and the relative and the absolute and the relative absolute and its absolute and its relative and the relative relative and its relative relative and the absolute and the absolute and its relative and its absolute and the absolute and the relative and the relative and its relative and its relative and its relative and the relative and the relative and the relative and the absolute and its absolute and its absolute and the relative and the relative and its relative and the relative and the relative and the absolute and the absolute and the absolute and the absolute and the absolute and its absolute and the absolute and its absolute and the absolute and the absolute and the absolute and the relative and the absolute and its relative and the absolute and the absolute and the relative and the absolute and the absolute and the absolute and the absolute and the relative and its absolute and the relative and its relative and the relative and the relative and its relative and the relative and the absolute and the relative and the relative and the relative and the relative and the relative and its and its and the absolute and the relative and the absolute and the absolute and its and the
+
+Generated tokens: 256
+Extracted answer: None

@@ -1,0 +1,13 @@
+scenario,trials,method,mean_rmse
+correlated,4,LS,1.9958314318168486
+correlated,4,Huber,1.9959695423158994
+correlated,4,independent_DFT,1.9956776958404419
+correlated,4,collective_DFT,1.9959840971918528
+correlated,4,spectral_DFT,1.995984097191964
+correlated,4,spectral_kernel_DFT,1.9959900740713996
+random,5,LS,0.4848892863105177
+random,5,Huber,0.34876171179280124
+random,5,independent_DFT,0.22877502958748866
+random,5,collective_DFT,0.22875930697354757
+random,5,spectral_DFT,0.22875930663044117
+random,5,spectral_kernel_DFT,0.22875696208140076

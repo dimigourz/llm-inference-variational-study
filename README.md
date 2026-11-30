@@ -89,9 +89,9 @@ Here, the vectors represent answer log-probabilities, mean trajectory log-probab
 
 Synthetic linear constraints provide a controlled setting for testing latent reliability variables, graph interactions and Fourier-preconditioned conjugate gradients. A change of basis or preconditioner is distinct from a change of the objective. Mutually consistent incorrect constraints expose a limitation of consistency-only inference.
 
-## Source archive
+## Research implementations
 
-The `experiments/` directory contains 41 distinct original Python implementations. All scripts share a directory to preserve their original local imports. Intermediate implementations are retained for comparison; byte-identical copies are omitted and documented in the [source manifest](results/source_manifest.csv).
+The [`experiments/`](experiments/) directory contains 14 principal Python implementations, selected to cover the six research directions below and their local dependencies. The remaining 27 original implementations are retained in [`archive/`](archive/README.md) for provenance, diagnostic studies and comparison with earlier formulations. All 41 distinct Python sources are preserved; the [source manifest](results/source_manifest.csv) records their repository paths. The principal implementations do not import modules from the archive.
 
 | Study | Main entry points |
 |---|---|
@@ -101,7 +101,8 @@ The `experiments/` directory contains 41 distinct original Python implementation
 | Token and hidden interventions | [`qwen_token_nonlocal_normalized.py`](experiments/qwen_token_nonlocal_normalized.py), [`qwen_token_nonlocal_kernels.py`](experiments/qwen_token_nonlocal_kernels.py), [`qwen_hidden_nonlocal_w16.py`](experiments/qwen_hidden_nonlocal_w16.py) |
 | Trajectory optimization | [`qwen_sampled_direction_nonlocal_parser_fixed.py`](experiments/qwen_sampled_direction_nonlocal_parser_fixed.py), [`qwen_complete_trajectory_search_scoring_fixed.py`](experiments/qwen_complete_trajectory_search_scoring_fixed.py) |
 | Graph and spectral methods | [`qwen_spectral_collective_dft.py`](experiments/qwen_spectral_collective_dft.py), [`qwen_graph_safe_benchmark.py`](experiments/qwen_graph_safe_benchmark.py), [`qwen_gsm8k_graph_benchmark.py`](experiments/qwen_gsm8k_graph_benchmark.py) |
-| Verification and refinement | [`qwen_selective_refinement.py`](experiments/qwen_selective_refinement.py), [`qwen_atomic_claim_audit.py`](experiments/qwen_atomic_claim_audit.py), [`qwen_contrastive_reasoning.py`](experiments/qwen_contrastive_reasoning.py) |
+
+The archived verification and refinement studies are supplementary to the variational inference investigation.
 
 ## Running the experiments
 
